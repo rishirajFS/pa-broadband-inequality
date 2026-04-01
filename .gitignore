@@ -1,0 +1,22 @@
+# Data
+data/raw/
+*.pkl
+*.joblib
+
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
